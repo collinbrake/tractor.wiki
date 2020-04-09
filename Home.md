@@ -17,7 +17,7 @@ We're building an open source low cost autonomous electric tractor for market fa
 
 # Design documents
 
-tractor-ng-v1
+* [[tractor-ng-v1-design-doc]] - our first tractor
 
 # Contribution
 We're still in the early days here, but build it, fork it, push it...  Keep in mind all contributions back should be compatible with our [Apache License 2.0](https://github.com/farm-ng/tractor/blob/master/LICENSE). We don't have or plan to have a contributor license agreement, see this [blog post](https://ben.balter.com/2018/01/02/why-you-probably-shouldnt-add-a-cla-to-your-open-source-project/) for rational.
