@@ -40,6 +40,6 @@ Overview of market garden tasks where the tractor is meant to be useful.
 ## Harvest
 
 # Tractor Overview
-![An early design](images/tractor-v01-render01-2020-04-09.jpg)
+![An early design](https://raw.githubusercontent.com/wiki/farm-ng/tractor/images/tractor-v01-render01-2020-04-09.jpg)
 
 
