@@ -1,6 +1,6 @@
-Design doc for the tractor-ng-v1, our first tractor.
+**WIP DRAFT** Design doc for the tractor-ng-v1, our first tractor. 
 
-# Overview
+# Intro
 
 farn-ng is developing a low cost autonomous electric tractor for the
 market farmer.  The tractor is designed to help with a variety of
@@ -79,5 +79,29 @@ Harvest also involves walking heavy totes to the pack shed. there are many cleve
 
 # Tractor Overview
 ![An early design](https://raw.githubusercontent.com/wiki/farm-ng/tractor/images/tractor-v01-render01-2020-04-09.jpg)
+
+The tractor is being designed with the market garden use-cases in mind. We're assuming that permanent beds, 30 inches wide, laid out in regular patterns with standard lengths and path widths, connected by well traveled roads to a barn or greenhouse, is generic enough to be useful to many market farmers. We're also considering this should be useful on a relatively small scale garden, say around 1/4 acres, and up to 2 or 3 acres of beds.  The cost of the tractor should be paid for quickly by the utility it brings to the operation, and be within the budget of an upstart farmer who lacks access to a large amount of capital.  The tractor must be easy to understand, and use, and easy to fix and add new tools and adapt to unforeseen usecases as we know farmers are quite creative.
+
+Primary features:
+* Simple differential electric two wheel drive
+  * High torque brushless DC hub motors meant for electric wheelbarrows, with 15" tires.  These are very low maintenance parts, and there are several vendors who sell similar products.  There are also many open source brushless motor controllers available on the market.
+  * Diff drive allows the tractor to turn in place around the drive wheels.
+  * Passive casters support the tractor, and follow the motion over most surfaces
+* Tractor chassis has 36 inch high clearance across the width of the beds enough for most fully grown crops
+  * Maximum flexibility for where the tractor may drive throughout the season, easily passing over most crops, with the wheels in the pathways.
+* Passive implements
+  * The first set of operations will be based on using existing implements which can be suspended from a toolbar or hitch, and carried, dragged or rolled on the ground in a straight line.
+  * Support lateral and vertical positioning of the implement over the bed for straight row operations.
+  * Planned support for drop spreading, tilthing, bed rolling, precision seeding, and mechanical weed cultivation
+* Accurate Autonomous Farm Navigation using GPS and camera sensors
+  * The tractor can repeatably drive up and down beds with centimeter level accuracy
+  * The tractor can be sent on missions that involve visiting multiple beds or locations on the farm
+  * Obstacles or traction issues handled gracefully
+* Safety - We are striving for an inherently safe tractor, however the first few versions of the tractor may have limitations w.r.t. safety or full autonomy.  Some steps we are considering include:
+  * Assessing the safety risks of the design with expert advisers.
+  * Implementing best practices for electrical and control integrity.
+  * Limiting the weight and speed of the tractor so that its unlikely to do serious harm if it runs into a person.
+  * Actively detect humans and animals to limit the chance of collision.
+  * Extensive testing of the design and algorithms in the field.
 
 
