@@ -27,7 +27,7 @@ in the food system farm-ng seeks to enable through open and
 appropriate technology.
 
 # Market Garden Overview
-Overview of market garden tasks where the tractor is meant to be useful.
+Overview of market garden tasks where the tractor is meant to be useful.  For farmers, this section represents the usecases for the tractor, but for engineers new to farming, this section is meant to be inspiration and useful for deriving the requirements of the tractor.
 
 Useful links for reading up:
 * https://www.highmowingseeds.com/blog/the-next-generation-of-farm-tools/
