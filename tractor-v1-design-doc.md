@@ -92,7 +92,7 @@ Primary Features and Design Goals:
 * Passive implements
   * The first set of operations will be based on using existing implements which can be suspended from a toolbar or hitch, and carried, dragged or rolled on the ground in a straight line.
   * Support lateral and vertical positioning of the implement over the bed for straight row operations.
-  * Planned support for drop spreading, tilthing, bed rolling, precision seeding, and mechanical weed cultivation
+  * Planned support for drop spreading, tilthing, bed rolling, precision seeding, and mechanical weed cultivation, and material transport
 * Accurate autonomous farm navigation using GPS and camera sensors
   * The tractor can repeatably drive up and down beds with centimeter level accuracy
   * The tractor can be sent on missions that involve visiting multiple beds or locations on the farm
