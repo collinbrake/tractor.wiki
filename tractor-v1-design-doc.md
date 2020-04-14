@@ -27,7 +27,7 @@ in the food system farm-ng seeks to enable through open and
 appropriate technology.
 
 # Market Garden Overview
-Overview of market garden tasks where the tractor is meant to be useful.  For farmers, this section represents the usecases for the tractor, but for engineers new to farming, this section is meant to be inspiration and useful for deriving the requirements of the tractor.
+Overview of market garden tasks where the tractor is meant to be useful.  For farmers, this section represents the usecases for the tractor, but for engineers new to farming, this section is meant to be inspiration for deriving the requirements of the tractor.
 
 Useful links for reading up:
 * https://www.highmowingseeds.com/blog/the-next-generation-of-farm-tools/
@@ -59,14 +59,23 @@ In a veggie garden, weeds are the constant invader, and must be kept to a minimu
 A popular method for organic growers is to force seeds to germinate in a warm damp environment and starve them by not allowing access to sunlight through the use of opaque [UV treated plastic tarps](http://www.themarketgardener.com/blog/six-best-tools-for-the-market-garden).  After 4-6 weeks in the spring or summer, most weeds can be completely killed using this method, leaving a bare soil to plant into.
 ### No-Dig/Mulch
 Minimizing soil disturbance to prevent weed seeds coming to the surface where they can germinate successfully has been shown to be an effective method for weed control.  A deep 3-6 inch layer of mulch (compost, straw, woodchips) can also be used to prevent weeds in beds.
+
+Plastic cloth or burlap may be used to cover the bed and holes made for the crop, such as strawberries or lettuce heads. This effectively prevents weed growth and has other benefits such as preventing strawberries from contacting the soil but some plastics bed covers are not reusable and this leads to a waste stream.
+
 ### Flame weeding/Stale Seedbed
-Here, a bed is prepared, but before planting, it is allowed to rest for 1 or 2 weeks to allow germination of weeds that have been brought to the surface.  The weeds are killed through flame weeding.  For crops that have a long germination time, such as carrots which might take 2 weeks, the carrots are planted along with a fast germinating crop such as radish.  When the radish emerges, the bed is flamed, killing the first set of weeds, and allowing the carrots to emerge a few days later into a stale bed.
+Here, a bed is prepared, but before planting, it is allowed to rest for 1 or 2 weeks to allow germination of weeds that have been brought to the surface.  The weeds are killed through flame weeding. The cash crop can then be planted into the weed free bed.
+
+ For crops that have a long germination time, such as carrots which might take 2 weeks, the carrots are planted along with a fast germinating crop such as radish.  When the radish emerges, the bed is flamed, killing the first set of weeds, and allowing the carrots to emerge a few days later into a stale bed.
 
 Flame weeding is also effective for regular weed maintenance on paths between beds.  Several flame weeders are available on the market, and are usually a torch with a hood.
 ### Cultivation
-Weekly to daily surface disturbance of beds and paths with simple rakes or hoes kills weeds at an early stage. The process is made easier by regularly spaced plantings so that the hoe may be dragged continuously along the length of the bed, or across the bed between plants.  When weeds are handled at this early stage, they are very fragile, and simple to deal with.  At tractor scale beds, weeding implements are dragged down the bed and take advantage of the same precise row spacing.
+Weekly to daily surface disturbance of beds and paths with simple rakes or hoes kills weeds at an early stage. The process is made easier by regularly spaced plantings so that the hoe may be dragged continuously along the length of the bed, or across the bed between plants.  When weeds are handled at this early stage, they are very fragile, and simple to deal with.  At tractor scale beds, weeding implements are dragged down the bed and take advantage of the same precise row spacing. Cultivation is most crucial before the cash crop gets to a size where it's canopy prevents weed competition.
 
 ## Harvest
+For salad greens such as baby spinach and lettuce mixes, the quick-cut greens harvestor is an example of a harvest aid. https://farmersfriendllc.com/products/harvest/quick-cut-greens-harvester
+
+Frequently, harvest involves bending over and cutting the crop, leading to sore backs and poor ergonomics.
+Harvest also involves walking heavy totes to the pack shed. there are many clever carts to help with working low to the ground and transporting heavy loads.
 
 # Tractor Overview
 ![An early design](https://raw.githubusercontent.com/wiki/farm-ng/tractor/images/tractor-v01-render01-2020-04-09.jpg)
