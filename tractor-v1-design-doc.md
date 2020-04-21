@@ -2,7 +2,7 @@
 
 # Intro
 
-farn-ng is developing a low cost autonomous electric tractor for the
+farm-ng is developing a low cost autonomous electric tractor for the
 market farmer.  The tractor is designed to help with a variety of
 tasks that take place on a market farm, from bed prep, planting, weed
 cultivation, to harvest. This is not your typical tractor; its small
