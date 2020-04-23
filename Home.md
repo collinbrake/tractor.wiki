@@ -6,6 +6,7 @@ We're building an open source low cost autonomous electric tractor for market fa
 * https://farm-ng.com/tractor Human readable description of the project, blog, and e-store
 * https://github.com/farm-ng/tractor/wiki - for design and road-mapping
 * https://github.com/farm-ng/tractor git repo for code, user/code/hw documentation, and hw assets
+* https://docs.farm-ng.com/tractor - github-pages rendered view of the documentation (through markdown files in the git repo).
 * (slack, or ...) for developer chat
 
 # Roadmap
