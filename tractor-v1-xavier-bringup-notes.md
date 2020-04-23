@@ -33,23 +33,7 @@ Follow instructions on https://github.com/jetsonhacks/installRealSenseSDK
 
 # xbox one s controller
 
-First disable bluetooth ertm as it messes with xbox one and linux bluetooth 
-Install sysfsutils
-```
-sudo apt-get install sysfsutils
-```
-Edit the config to disable bluetooth ertm
-```
-sudo nano /etc/sysfs.conf
-```
-Append this to the end of the config
-```
-/module/bluetooth/parameters/disable_ertm=1
-```
-Reboot your machine.
-```
-sudo reboot
-```
+First disable bluetooth ertm as it messes with xbox one and linux bluetooth.  This is handled in the driver service now (https://github.com/farm-ng/tractor/blob/master/app/tractor/driver/bringup_bluetooth.sh)
 
 Pair over the command line, see this for a guide https://approxeng.github.io/approxeng.input/bluetooth.html
 
@@ -85,3 +69,11 @@ Connection successful
 Changing C8:3F:26:E7:23:D4 trust succeeded
 ```
 TODO Add this sequence to the web browser based configuration tool.
+
+# docker
+
+So that docker will start on boot without first issuing a command like ``docker ps``, and successfully bring up the dockers which are the tractor services run this one time:
+
+```
+sudo systemctl enable docker
+```
