@@ -1,0 +1,34 @@
+Disable power save on wifi:
+
+From: https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%2520Linux%2520Driver%2520Package%2520Development%2520Guide%2Fpower_management_nano.html
+
+```
+WiFi Power Management
+If you face WiFi performance issues, you may try disabling WiFi power management to see if that resolves them. Note that disabling WiFi power management increases power consumption.
+Documentation about WiFi configuration options, including power management, including wifi.powersave, is available in the ubuntu.com documentation page Edit Connections.
+To disable WiFi power management
+1.Open the file /etc/NetworkManager/conf.d/default-wifi-powersave-on.conf.
+2.Set the option wifi.powersave to 2. (This option’s default value is 3.)
+3.Reboot the device or restart network manager.
+```
+
+USB power cycle issue:
+
+When soft rebooting the computer, I notice that both the t265 and canable.io devices have trouble starting.  When hard power cycling the machine it seems to help (``sudo reboot`` and the devices fail to enumerate properly, and ``sudo poweroff`` and they do).  Also, when using a usb hub, I notice the t265 can't be connected to.
+
+There are a few issues referring to a race condition in the bootloader for the t265 and USB hubs.
+https://github.com/IntelRealSense/librealsense/issues/5527
+
+A work around can be accomplished with uhubctl, basically tell the USB to power off and then on, in some magic sequence to get the devices to properly enumerate... Not happy with it, but it should be workable for now.
+https://github.com/mvp/uhubctl
+
+I found that i could sometimes get the realsense to enumerate if i did the following:
+
+``` bash
+sudo ./uhubctl -a off
+sleep 2
+sudo ./uhubctl -a on
+sleep 2
+sudo ./uhubctl -a on -R # for reset
+```
+
