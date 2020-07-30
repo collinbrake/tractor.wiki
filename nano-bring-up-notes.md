@@ -25,10 +25,10 @@ https://github.com/mvp/uhubctl
 I found that i could sometimes get the realsense to enumerate if i did the following:
 
 ``` bash
-sudo ./uhubctl -a off
+./uhubctl -a off
 sleep 2
-sudo ./uhubctl -a on
+./uhubctl -a on
 sleep 2
-sudo ./uhubctl -a on -R # for reset
+./uhubctl -a on -R # for reset
 ```
 
