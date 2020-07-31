@@ -18,11 +18,18 @@ When soft rebooting the computer, I notice that both the t265 and canable.io dev
 
 There are a few issues referring to a race condition in the bootloader for the t265 and USB hubs.
 https://github.com/IntelRealSense/librealsense/issues/5527
+https://github.com/IntelRealSense/librealsense/issues/6695
 
-A work around can be accomplished with uhubctl, basically tell the USB to power off and then on, in some magic sequence to get the devices to properly enumerate... Not happy with it, but it should be workable for now.
+Appar work around can be accomplished with uhubctl, basically tell the USB to power off and then on, in some magic sequence to get the devices to properly enumerate...  I haven't gotten this to work consistently!
 https://github.com/mvp/uhubctl
 
-I found that i could sometimes get the realsense to enumerate if i did the following:
+The issue I see when attaching the t265 to a usb hub.
+```
+ rs-enumerate-devices 
+ 30/07 16:58:39,496 ERROR [547696295952] (tm-boot.h:39) Error booting T265
+```
+https://github.com/IntelRealSense/librealsense/issues/6695
+I found that i could sometimes get the real-sense to enumerate if i did the following, but not very repeatable. Still needs work.
 
 ``` bash
 ./uhubctl -a off
@@ -31,4 +38,5 @@ sleep 2
 sleep 2
 ./uhubctl -a on -R # for reset
 ```
+
 
