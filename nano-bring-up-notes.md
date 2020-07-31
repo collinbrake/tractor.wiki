@@ -28,7 +28,7 @@ The issue I see when attaching the t265 to a usb hub.
  rs-enumerate-devices 
  30/07 16:58:39,496 ERROR [547696295952] (tm-boot.h:39) Error booting T265
 ```
-https://github.com/IntelRealSense/librealsense/issues/6695
+
 I found that i could sometimes get the real-sense to enumerate if i did the following, but not very repeatable. Still needs work.
 
 ``` bash
