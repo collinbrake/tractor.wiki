@@ -19,8 +19,9 @@ When soft rebooting the computer, I notice that both the t265 and canable.io dev
 There are a few issues referring to a race condition in the bootloader for the t265 and USB hubs.
 https://github.com/IntelRealSense/librealsense/issues/5527
 https://github.com/IntelRealSense/librealsense/issues/6695
+https://github.com/IntelRealSense/librealsense/issues/4681
 
-Appar work around can be accomplished with uhubctl, basically tell the USB to power off and then on, in some magic sequence to get the devices to properly enumerate...  I haven't gotten this to work consistently!
+Apparently work around can be accomplished with uhubctl, basically tell the USB to power off and then on, in some magic sequence to get the devices to properly enumerate...  I haven't gotten this to work consistently yet...
 https://github.com/mvp/uhubctl
 
 The issue I see when attaching the t265 to a usb hub.
