@@ -39,4 +39,11 @@ sleep 2
 ./uhubctl -a on -R # for reset
 ```
 
+From intel's spec sheet (https://dev.intelrealsense.com/docs/tracking-camera-t265-datasheet)
+
+```
+1. If T261/T265 is being connected to host system via USB hub, keep in mind that T261/T265 will enter into USB
+enumeration protocol as soon as 5V has been provided on VBUS pin. USB protocol is handled by the Movidius MA215x
+device. Make sure USB hub is connected and enumerated to host system prior to power being supplied to T261/T265.
+````
 
