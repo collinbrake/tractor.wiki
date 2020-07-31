@@ -30,15 +30,8 @@ The issue I see when attaching the t265 to a usb hub.
  30/07 16:58:39,496 ERROR [547696295952] (tm-boot.h:39) Error booting T265
 ```
 
-I found that i could sometimes get the real-sense to enumerate if i did the following, but not very repeatable. Still needs work.
-
-``` bash
-./uhubctl -a off
-sleep 2
-./uhubctl -a on
-sleep 2
-./uhubctl -a on -R # for reset
-```
+A partial work around without a hub is here: https://github.com/IntelRealSense/librealsense/issues/4681#issuecomment-666959230
+Basically plug into port other than 1 and cycle the power with : ``./uhubctl -l 1-2 -p 1 -a cycle``.
 
 From intel's spec sheet (https://dev.intelrealsense.com/docs/tracking-camera-t265-datasheet)
 
