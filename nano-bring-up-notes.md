@@ -147,6 +147,29 @@ cd ~/tractor
 python -m farm_ng.motor
 ```
 
+Test cameras
+------------
+Enumerate cameras:
+```bash
+rs-enumerate-devices
+```
+Test cameras are sending pose.
+```bash
+rs-pose
+```
+
+Note remove the blue tape from factory off the lens on the t265 or it won't stream.
+
+```bash
+cd ~/tractor/
+mkdir build
+cd build
+cmake ..
+make
+cpp/farm_ng/farm-ng-tracking_camera
+```
+
+
 
 
 
