@@ -46,14 +46,21 @@ headless bringup
 
 Follow guide here:
 
-1. https://desertbot.io/blog/jetson-nano-headless-wifi-setup
+1. https://www.jetsonhacks.com/2019/08/21/jetson-nano-headless-setup/
+  - alternative guide: https://desertbot.io/blog/jetson-nano-headless-wifi-setup
+
+Attach usb and boot nano, then login using screen.  You may have to do this as sudo:
+
+```
+sudo screen /dev/ttyACM0 115200
+```
+Follow steps.
 
 Clone repository
 ----------------
 ```
-cd ~/
-git clone https://github.com/farm-ng/tractor
-git submodule update --init
+cd traccd ~/
+git clone --recursive https://github.com/farm-ng/tractor
 ```
 
 Canbus
