@@ -85,6 +85,13 @@ cd ~/tractor/
 ./bootstrap.sh
 ```
 
+Enable blueetooth controller:
+
+```bash
+sudo systemctl enable bluetooth
+sudo systemctl start bluetooth
+```
+
 Pair bluetooth controller.
 
 ```bash
