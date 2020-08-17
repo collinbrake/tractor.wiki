@@ -66,11 +66,12 @@ git clone --recursive https://github.com/farm-ng/tractor
 Canbus
 ------
 Configure vescs with the vesc-tool:
-- right motor is vesc id 7
-- left motor is vesc id 9
-- Set Can Status Message Mode CAN_STATUS_1_2_3_4_5 
-- Ensure can baud rate is 500K
-- Can status rate 50hz
+- app settings -> general -> right motor is vesc id 7
+- app settings -> general -> left motor is vesc id 9
+- app settings -> general -> Set Can Status Message Mode CAN_STATUS_1_2_3_4_5 
+- app settings -> general -> Ensure can baud rate is 500K
+- app settings -> general -> Can status rate 50hz
+- Click write app configuration
 
 Bring up canable iface:
 - cd ~/tractor/app/tractor/driver
