@@ -59,7 +59,7 @@ Follow steps.
 Clone repository
 ----------------
 ```
-cd traccd ~/
+cd ~/
 git clone --recursive https://github.com/farm-ng/tractor
 ```
 
