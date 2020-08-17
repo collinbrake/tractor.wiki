@@ -88,7 +88,7 @@ cd ~/tractor/
 Pair bluetooth controller.
 
 ```bash
-sudo bluetoothadm
+sudo bluetoothctl
 ```
 
 In the terminal it brings up:
