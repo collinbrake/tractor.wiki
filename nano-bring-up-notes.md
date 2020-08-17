@@ -48,6 +48,34 @@ Follow guide here:
 
 1. https://desertbot.io/blog/jetson-nano-headless-wifi-setup
 
+Clone repository
+----------------
+```
+cd ~/
+git clone https://github.com/farm-ng/tractor
+git submodule update --init
+```
+
+Canbus
+------
+Configure vescs with the vesc-tool:
+- right motor is vesc id 7
+- left motor is vesc id 9
+- Set Can Status Message Mode CAN_STATUS_1_2_3_4_5 
+- Ensure can baud rate is 500K
+- Can status rate 50hz
+
+Bring up canable iface:
+- cd ~/tractor/app/tractor/driver
+- sudo ./bringup_can.sh
+- watch ip -details -statistics link show can0
+- candump can0
+
+
+
+
+
+
 
 
 
