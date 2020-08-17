@@ -67,7 +67,7 @@ Canbus
 ------
 Configure vescs with the vesc-tool:
 - app settings -> general -> right motor is vesc id 7
-- app settings -> general -> left motor is vesc id 9
+- app settings -> general -> left motor is vesc id 9 (with power switch)
 - app settings -> general -> Set Can Status Message Mode CAN_STATUS_1_2_3_4_5 
 - app settings -> general -> Ensure can baud rate is 500K
 - app settings -> general -> Can status rate 50hz
