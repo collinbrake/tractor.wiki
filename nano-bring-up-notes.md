@@ -126,7 +126,14 @@ python -m farm_ng.joystick
 Test motors controllers (lift wheels off ground)
 ------------------------------------------------
 
-First build protobuf files:
+First add user to docker group:
+
+```
+sudo usermod -aG docker farmer
+```
+Log out and then back in for it to take effect.
+
+Then build protobuf files:
 
 ```bash
 cd ~/tractor
