@@ -81,8 +81,13 @@ Bring up canable iface:
 
 Install system dependencies:
 ```
-apt-get install python3-pip
-pip3 install virtualenv
+cd ~/tractor/
+./bootstrap.sh
+```
+
+Pair bluetooth controller
+```bash
+sudo bluetoothadm
 ```
 
 
