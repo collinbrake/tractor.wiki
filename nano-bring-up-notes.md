@@ -85,9 +85,24 @@ cd ~/tractor/
 ./bootstrap.sh
 ```
 
-Pair bluetooth controller
+Pair bluetooth controller.
+
 ```bash
 sudo bluetoothadm
+```
+
+In the terminal it brings up:
+```
+scan on
+```
+
+Press the share button + ps4 button until the controller flashes.
+When the addr appears enter in:
+
+```
+pair <ADDR of controller>
+connect <ADDR>
+trust <ADDR>
 ```
 
 
