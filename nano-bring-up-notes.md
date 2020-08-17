@@ -154,6 +154,7 @@ Enumerate cameras:
 rs-enumerate-devices
 ```
 
+If you get the following error, its caused from the devices being plugged in during the udev rules update.  Re-plug the cameras and try again.
 ```
 farmer@tractor0003:~/tractor$ rs-enumerate-devices 
  17/08 18:15:01,415 ERROR [548006784144] (handle-libusb.h:51) failed to open usb interface: 0, error: RS2_USB_STATUS_ACCESS
