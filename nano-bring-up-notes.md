@@ -123,6 +123,15 @@ cd ~/tractor
 python -m farm_ng.joystick
 ```
 
+Test motors controllers (lift wheels off ground)
+------------------------------------------------
+
+```bash
+cd ~/tractor
+. setup.bash
+python -m farm_ng.motor
+```
+
 
 
 
