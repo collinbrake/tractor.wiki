@@ -126,6 +126,14 @@ python -m farm_ng.joystick
 Test motors controllers (lift wheels off ground)
 ------------------------------------------------
 
+First build protobuf files:
+
+```bash
+cd ~/tractor
+make
+```
+
+Then run motor api smoke tester.
 ```bash
 cd ~/tractor
 . setup.bash
