@@ -153,6 +153,13 @@ Enumerate cameras:
 ```bash
 rs-enumerate-devices
 ```
+
+```
+farmer@tractor0003:~/tractor$ rs-enumerate-devices 
+ 17/08 18:15:01,415 ERROR [548006784144] (handle-libusb.h:51) failed to open usb interface: 0, error: RS2_USB_STATUS_ACCESS
+ 17/08 18:15:01,415 ERROR [548006784144] (tm-boot.h:42) Failed to open T265 zero interface
+```
+
 Test cameras are sending pose.
 ```bash
 rs-pose
