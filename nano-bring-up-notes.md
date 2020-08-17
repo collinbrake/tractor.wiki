@@ -115,6 +115,13 @@ trust <ADDR>
 
 Subsequent connections may be made simply by pressing the ps4 button while it is near computer.
 
+Test joystick
+-------------
+```bash
+cd ~/tractor
+. setup.bash
+python -m farm_ng.joystick
+```
 
 
 
