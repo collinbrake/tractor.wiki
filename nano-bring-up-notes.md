@@ -41,3 +41,13 @@ enumeration protocol as soon as 5V has been provided on VBUS pin. USB protocol i
 device. Make sure USB hub is connected and enumerated to host system prior to power being supplied to T261/T265.
 ````
 
+headless bringup
+----------------
+
+Follow guide here:
+
+1. https://desertbot.io/blog/jetson-nano-headless-wifi-setup
+
+
+
+
