@@ -103,15 +103,17 @@ In the terminal it brings up:
 scan on
 ```
 
-Press the share button + ps4 button until the controller flashes.
-When the addr appears enter in:
+Press the share button + ps4 button until the controller strobes, it takes few seconds.
+When the addr appears as something like "wireless controller":
 
+If the bellow steps fail, enter pairing mode as above and complete the task quickly.
 ```
 pair <ADDR of controller>
 connect <ADDR>
 trust <ADDR>
 ```
 
+Subsequent connections may be made simply by pressing the ps4 button while it is near computer.
 
 
 
