@@ -71,7 +71,11 @@ Bring up canable iface:
 - watch ip -details -statistics link show can0
 - candump can0
 
-
+Install system dependencies:
+```
+apt-get install python3-pip
+pip3 install virtualenv
+```
 
 
 
