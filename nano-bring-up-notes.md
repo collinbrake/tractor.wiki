@@ -195,6 +195,7 @@ make
 ```
 
 Preview Camera Stream
+This command will only work for those doing the bringup on Ubuntu for now...  
 ```
 cpp/farm_ng/farm-ng-tracking_camera
 ```
