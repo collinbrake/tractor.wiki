@@ -1,9 +1,13 @@
+General Notes
+-------------
+
 Disable power save on wifi:
 
 From: https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%2520Linux%2520Driver%2520Package%2520Development%2520Guide%2Fpower_management_nano.html
 
-```
 WiFi Power Management
+
+```
 If you face WiFi performance issues, you may try disabling WiFi power management to see if that resolves them. Note that disabling WiFi power management increases power consumption.
 Documentation about WiFi configuration options, including power management, including wifi.powersave, is available in the ubuntu.com documentation page Edit Connections.
 To disable WiFi power management
