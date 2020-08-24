@@ -41,7 +41,7 @@ enumeration protocol as soon as 5V has been provided on VBUS pin. USB protocol i
 device. Make sure USB hub is connected and enumerated to host system prior to power being supplied to T261/T265.
 ````
 
-headless bringup
+Headless Bringup
 ----------------
 
 Follow guide here:
@@ -55,6 +55,8 @@ Attach usb and boot nano, then login using screen.  You may have to do this as s
 sudo screen /dev/ttyACM0 115200
 ```
 Follow steps.
+If using the macOS guide above, there is no need to create a swap file so skip step 17.  
+The fan is always on in our current setup, so no need for step 18 either.  
 
 Clone repository
 ----------------
@@ -74,10 +76,16 @@ Configure vescs with the vesc-tool:
 - Click write app configuration
 
 Bring up canable iface:
+```
 - cd ~/tractor/app/tractor/driver
 - sudo ./bringup_can.sh
+```
+
+To monitor status : 
+```
 - watch ip -details -statistics link show can0
 - candump can0
+```
 
 Install system dependencies:
 ```
@@ -85,15 +93,15 @@ cd ~/tractor/
 ./bootstrap.sh
 ```
 
-Enable blueetooth controller:
+Enable bluetooth controller:
 
 ```bash
 sudo systemctl enable bluetooth
 sudo systemctl start bluetooth
 ```
 
-Pair bluetooth controller.
-
+Pair Bluetooth controller
+-------------------------
 ```bash
 sudo bluetoothctl
 ```
@@ -112,8 +120,8 @@ pair <ADDR of controller>
 connect <ADDR>
 trust <ADDR>
 ```
-
 Subsequent connections may be made simply by pressing the ps4 button while it is near computer.
+Type 'quit' to exit bluetoothctl 
 
 Test joystick
 -------------
@@ -122,6 +130,8 @@ cd ~/tractor
 . setup.bash
 python -m farm_ng.joystick
 ```
+You should see value streaming in terminal when buttons or joysticks are actuated on the controller.
+
 
 Test motors controllers (lift wheels off ground)
 ------------------------------------------------
@@ -161,6 +171,9 @@ farmer@tractor0003:~/tractor$ rs-enumerate-devices
  17/08 18:15:01,415 ERROR [548006784144] (tm-boot.h:42) Failed to open T265 zero interface
 ```
 
+Ensure the cameras are plugged directly into one of these three USB ports on the nano, and not a USB hub of any kind.  This is due to the race condition of the bootloader, see https://github.com/IntelRealSense/librealsense/issues/4681
+![](https://user-images.githubusercontent.com/153678/89007879-79f5ea00-d2be-11ea-8b8d-31f34be27269.jpg)
+
 Test cameras are sending pose.
 ```bash
 rs-pose
@@ -168,12 +181,17 @@ rs-pose
 
 Note remove the blue tape from factory off the lens on the t265 or it won't stream.
 
+Build Repo
 ```bash
 cd ~/tractor/
 mkdir build
 cd build
 cmake ..
 make
+```
+
+Preview Camera Stream
+```
 cpp/farm_ng/farm-ng-tracking_camera
 ```
 
