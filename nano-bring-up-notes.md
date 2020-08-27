@@ -62,6 +62,18 @@ Follow steps.
 If using the macOS guide above, there is no need to create a swap file so skip step 17.  
 The fan is always on in our current setup, so no need for step 18 either.  
 
+Connect to wifi
+-----------------
+Connect ethernet to router or something that provides DNS, then follow this guide to assoicate with your wifi network:
+
+https://desertbot.io/blog/how-to-add-a-dual-wifi-bluetooth-card-to-a-jetson-nano-intel-8265
+
+Basically:
+
+```bash
+sudo nmcli dev wifi connect <wifi SSID> password <PASSWORD> ifname wlan0
+```
+
 Clone repository
 ----------------
 ```
