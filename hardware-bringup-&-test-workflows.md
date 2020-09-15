@@ -3,6 +3,7 @@
 # Preconditions:
 #   - Ensure the tractor is on a wifi network with internet access
 #   - Ensure there are no local changes
+#.  - Ensure you are in the root-level `tractor` directory
 # Examples: 
 #  ./scripts/switch.sh 999
 #  ./scripts/switch.sh master
@@ -16,7 +17,7 @@ make
 #   ./env.sh python -m farm_ng.wifi ap
 
 # Restart the tractor
-sudo shutdown -r now
+sudo reboot
 ```
 
 ## HW Test Sequence
