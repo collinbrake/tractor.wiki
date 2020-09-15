@@ -53,6 +53,7 @@ Before pressing the deadman or L2 button...
 ## Log Collection
 ```
 # Save and upload a log to the farm-ng/tractor-logs repository
+cd tractor
 ./scripts/collect-logs.sh
 ```
 
