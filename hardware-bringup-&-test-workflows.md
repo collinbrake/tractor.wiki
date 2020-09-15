@@ -49,8 +49,11 @@ Before pressing the deadman or L2 button...
 - Bring it up to speed and estop the robot.  Insures that the dynamic braking resistors are working.  
 - Ensure the mechanical handbrake works on both wheels
 
-
-
+## Log Collection
+```
+# Save and upload a log to the farm-ng/tractor-logs repository
+./scripts/collect-logs.sh
+```
 
 
 
