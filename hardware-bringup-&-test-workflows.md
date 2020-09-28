@@ -137,6 +137,12 @@
    git merge ethanrublee/configurable-turn-radius
    ```
 
+5. Ensure all submodules are up to date
+
+   ```bash
+   git submodule update --init --recursive
+   ```
+
 ### IV. Push my local changes to Github for backup and team collaboration
 
 ```bash
