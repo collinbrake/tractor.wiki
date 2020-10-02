@@ -20,7 +20,7 @@ sudo apt-get update && sudo apt-get install -y \
   python3-pip
 ```
 
-# Fork the Code
+## Fork the Code
 
 Navigate to our github repository at [https://github.com/farm-ng/tractor](https://github.com/farm-ng/tractor).
 
@@ -46,7 +46,7 @@ pip3 install -r requirements-dev.txt
 pre-commit install
 ```
 
-# git fork flow
+## git fork flow
 We're using the fork model for collaboration. To start work on a feature request or bug fix, create a new branch based on the HEAD of upstream master
 ```
 git fetch upstream
@@ -61,3 +61,10 @@ git push origin HEAD
 ```
 
 Once your code is reviewed and ready for merging into upstream, a maintainer will merge your branch into master as a squash merge commit, so intermediate changes in your pull request will be compressed into a single commit with only the final difference into the head of master.
+
+## Frontend development workflow
+- `systemctl stop tractor-webservices`
+- Edit endpoints in frontend code to point to `<robot-ip>:8081/<path>`
+- Start webpack-dev-server (with support for remote clients)
+  - `cd app/frontend && yarn dev-start-remote`
+- `./env.sh && cd go/webrtc && PORT=8081 go run cmd/proxy-server/main.go`
