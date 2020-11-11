@@ -53,7 +53,7 @@ git fetch upstream
 git checkout -b my-new-feature upstream/master
 ```
 
-Work on your feature until you think its ready for some feedback.  Push it up to your fork and make a pull request of your branch into farm-ng/tractor master.
+Work on your feature until you think it's ready for some feedback.  Push it up to your fork and make a pull request of your branch into farm-ng/tractor master.
 
 To push your code:
 ```
@@ -61,6 +61,9 @@ git push origin HEAD
 ```
 
 Once your code is reviewed and ready for merging into upstream, a maintainer will merge your branch into master as a squash merge commit, so intermediate changes in your pull request will be compressed into a single commit with only the final difference into the head of master.
+
+## General development workflow
+- From the root of the repository, run `make`.
 
 ## Frontend development workflow
 - `systemctl stop tractor-webservices`
