@@ -12,3 +12,4 @@
     - `PORT=8080 build/go/farm_ng_webservices`
     - go to localhost:8080 in a browser
       - if the ipc_logger is running, it should show up in the processes block on the right
+    - Could write a python script and display data here
