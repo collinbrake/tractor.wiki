@@ -29,7 +29,7 @@ Click the Fork button at the top right hand corner of the page. See this [tutori
 
 Navigate to your fork of the tractor project and grab the clone url. Open up a terminal and clone the repository
 ```bash
-git clone git@github.com:USERNAME/tractor ~/tractor
+git clone --recursive git@github.com:USERNAME/tractor ~/tractor
 ```
 
 Setup an upstream remote in your local clone of the project, so you can easily stay in sync with ``farm-ng/tractor``.  See the [github guide for staying in sync](https://help.github.com/en/github/getting-started-with-github/fork-a-repo#keep-your-fork-synced).
